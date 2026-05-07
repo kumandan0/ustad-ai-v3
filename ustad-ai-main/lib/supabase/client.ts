@@ -304,22 +304,16 @@ async function uploadFile(bucket: string, filePath: string, file: Blob | File, f
   formData.append("path", filePath);
   formData.append("file", file, fileName ?? (file instanceof File ? file.name : "upload.bin"));
 
-  console.log("[v0] uploadFile called:", { bucket, filePath, fileSize: file.size });
-
   try {
     const response = await fetch("/api/files", {
       method: "POST",
       body: formData,
     });
 
-    console.log("[v0] uploadFile response status:", response.status);
-
     const payload = (await response.json().catch(() => ({}))) as {
       data?: { path: string; publicUrl: string; contentType?: string };
       error?: string;
     };
-
-    console.log("[v0] uploadFile payload:", payload);
 
     if (!response.ok) {
       return {
@@ -333,7 +327,6 @@ async function uploadFile(bucket: string, filePath: string, file: Blob | File, f
       error: null,
     };
   } catch (error) {
-    console.error("[v0] uploadFile error:", error);
     return {
       data: null,
       error: error instanceof Error ? error : new Error("Upload failed."),

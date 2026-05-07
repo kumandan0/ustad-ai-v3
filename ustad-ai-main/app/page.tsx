@@ -984,15 +984,11 @@ export default function UstadAI() {
     const existingMaterial = materials[weekIndex]?.[fileType];
 
     try {
-      console.log("[v0] Starting file upload:", { filePath, fileName: file.name, fileSize: file.size });
       const { data: uploadData, error: uploadError } = await supabase.storage
         .from("law-tutor-files")
         .upload(filePath, file);
 
-      console.log("[v0] Upload response:", { uploadData, uploadError });
-
       if (uploadError || !uploadData?.publicUrl) {
-        console.log("[v0] Upload failed:", { uploadError, uploadData });
         throw uploadError ?? new Error("Dosya URL'si oluşturulamadı.");
       }
 
