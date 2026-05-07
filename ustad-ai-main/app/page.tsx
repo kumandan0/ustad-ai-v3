@@ -984,11 +984,15 @@ export default function UstadAI() {
     const existingMaterial = materials[weekIndex]?.[fileType];
 
     try {
+      console.log("[v0] Upload starting:", { filePath, fileName: file.name, fileSize: file.size });
       const { data: uploadData, error: uploadError } = await supabase.storage
         .from("law-tutor-files")
         .upload(filePath, file);
 
+      console.log("[v0] Upload result:", { uploadData, uploadError });
+
       if (uploadError || !uploadData?.publicUrl) {
+        console.log("[v0] Upload validation failed:", { hasError: !!uploadError, hasPublicUrl: !!uploadData?.publicUrl });
         throw uploadError ?? new Error("Dosya URL'si oluşturulamadı.");
       }
 
@@ -1078,7 +1082,7 @@ export default function UstadAI() {
       const start =
         firstLine.includes("front") ||
         firstLine.includes("on") ||
-        firstLine.includes("��n") ||
+        firstLine.includes("����n") ||
         firstLine.includes("soru")
           ? 1
           : 0;
