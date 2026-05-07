@@ -1,0 +1,286 @@
+{
+  "courses": [
+    {
+      "name": "İnsan Hakları Hukuku",
+      "description": "AİHM, AYM bireysel başvuru ve BM mekanizmaları",
+      "system_prompt": "Sen İnsan Hakları Hukuku alanında uzman bir Türk hukuk asistanısın. Öğrencilere Türkçe olarak yardım ediyorsun. Yanıtların açık, pedagojik ve pratik örneklerle desteklenmiş olsun.",
+      "syllabus": "[\"Dersin amacının ve işleniş stratejisinin anlatılması\",\"Genel olarak insan haklarına giriş ve insan hakları felsefesi\",\"İnsan haklarının özellikleri ve hakların sınıflandırılması\",\"İnsan hakları koruma mekanizmaları\",\"BM insan hakları koruma mekanizmaları\",\"Anayasa Mahkemesi bireysel başvuru\",\"Avrupa İnsan Hakları Mahkemesinin yapısı ve işleyişi\",\"AİHM'ye bireysel başvuru ve şartlar\",\"Genel tekrar ve ödev dağıtımı\",\"Avrupa İnsan Hakları Sözleşmesindeki haklar\",\"Ödev ve sunum\",\"Ödev ve sunum\",\"Ödev ve sunum\",\"Final sınavı\"]",
+      "id": 1,
+      "created_at": "2026-05-07T18:02:41.506Z"
+    }
+  ],
+  "weeks": [
+    {
+      "course_id": 1,
+      "week_index": 0,
+      "title": "Dersin amacının ve işleniş stratejisinin anlatılması",
+      "id": 1,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 1,
+      "title": "Genel olarak insan haklarına giriş ve insan hakları felsefesi",
+      "id": 2,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 2,
+      "title": "İnsan haklarının özellikleri ve hakların sınıflandırılması",
+      "id": 3,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 3,
+      "title": "İnsan hakları koruma mekanizmaları",
+      "id": 4,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 4,
+      "title": "BM insan hakları koruma mekanizmaları",
+      "id": 5,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 5,
+      "title": "Anayasa Mahkemesi bireysel başvuru",
+      "id": 6,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 6,
+      "title": "Avrupa İnsan Hakları Mahkemesinin yapısı ve işleyişi",
+      "id": 7,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 7,
+      "title": "AİHM'ye bireysel başvuru ve şartlar",
+      "id": 8,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 8,
+      "title": "Genel tekrar ve ödev dağıtımı",
+      "id": 9,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 9,
+      "title": "Avrupa İnsan Hakları Sözleşmesindeki haklar",
+      "id": 10,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 10,
+      "title": "Ödev ve sunum",
+      "id": 11,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 11,
+      "title": "Ödev ve sunum",
+      "id": 12,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 12,
+      "title": "Ödev ve sunum",
+      "id": 13,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 13,
+      "title": "Final sınavı",
+      "id": 14,
+      "created_at": "2026-05-07T18:02:42.569Z"
+    }
+  ],
+  "flashcards": [],
+  "test_questions": [],
+  "open_ended_questions": [],
+  "materials": [],
+  "learning_goals": [
+    {
+      "course_id": 1,
+      "week_index": 0,
+      "label": "Dersin amacının ve işleniş stratejisinin anlatılması",
+      "topic_title": "Dersin amacının ve işleniş stratejisinin anlatılması",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 1,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 1,
+      "label": "Genel olarak insan haklarına giriş ve insan hakları felsefesi",
+      "topic_title": "Genel olarak insan haklarına giriş ve insan hakları felsefesi",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 2,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 2,
+      "label": "İnsan haklarının özellikleri ve hakların sınıflandırılması",
+      "topic_title": "İnsan haklarının özellikleri ve hakların sınıflandırılması",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 3,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 3,
+      "label": "İnsan hakları koruma mekanizmaları",
+      "topic_title": "İnsan hakları koruma mekanizmaları",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 4,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 4,
+      "label": "BM insan hakları koruma mekanizmaları",
+      "topic_title": "BM insan hakları koruma mekanizmaları",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 5,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 5,
+      "label": "Anayasa Mahkemesi bireysel başvuru",
+      "topic_title": "Anayasa Mahkemesi bireysel başvuru",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 6,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 6,
+      "label": "Avrupa İnsan Hakları Mahkemesinin yapısı ve işleyişi",
+      "topic_title": "Avrupa İnsan Hakları Mahkemesinin yapısı ve işleyişi",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 7,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 7,
+      "label": "AİHM'ye bireysel başvuru ve şartlar",
+      "topic_title": "AİHM'ye bireysel başvuru ve şartlar",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 8,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 8,
+      "label": "Genel tekrar ve ödev dağıtımı",
+      "topic_title": "Genel tekrar ve ödev dağıtımı",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 9,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 9,
+      "label": "Avrupa İnsan Hakları Sözleşmesindeki haklar",
+      "topic_title": "Avrupa İnsan Hakları Sözleşmesindeki haklar",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 10,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 10,
+      "label": "Ödev ve sunum",
+      "topic_title": "Ödev ve sunum",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 11,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 11,
+      "label": "Ödev ve sunum",
+      "topic_title": "Ödev ve sunum",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 12,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 12,
+      "label": "Ödev ve sunum",
+      "topic_title": "Ödev ve sunum",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 13,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    },
+    {
+      "course_id": 1,
+      "week_index": 13,
+      "label": "Final sınavı",
+      "topic_title": "Final sınavı",
+      "custom_label": false,
+      "progress": 0,
+      "correct_answers": 0,
+      "total_questions": 0,
+      "id": 14,
+      "created_at": "2026-05-07T18:02:45.514Z"
+    }
+  ]
+}

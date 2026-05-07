@@ -283,7 +283,7 @@ export async function queryTable(request: DbRequest) {
   });
 }
 
-export async function storeUploadedFile(bucket: string, filePath: string, file: File) {
+export async function storeUploadedFile(bucket: string, filePath: string, file: File | Blob) {
   const { absolutePath, relativePath } = resolveUploadPath(bucket, filePath);
   await fs.mkdir(path.dirname(absolutePath), { recursive: true });
 

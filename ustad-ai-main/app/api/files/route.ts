@@ -75,13 +75,26 @@ export async function POST(request: NextRequest) {
     const filePath = String(formData.get("path") ?? "");
     const file = formData.get("file");
 
-    if (!bucket || !filePath || !(file instanceof File)) {
+    console.log("[v0] POST /api/files - bucket:", bucket, "path:", filePath);
+    console.log("[v0] POST /api/files - file type:", file?.constructor?.name, "instanceof File:", file instanceof File, "instanceof Blob:", file instanceof Blob);
+
+    // Use Blob check as fallback since File extends Blob and cross-realm instanceof can fail
+    const isValidFile = file instanceof File || (file instanceof Blob && typeof (file as any).name === "string");
+    
+    if (!bucket || !filePath || !isValidFile) {
+      console.log("[v0] POST /api/files - validation failed:", { bucket, filePath, fileType: file?.constructor?.name, isValidFile });
       return NextResponse.json({ error: "Eksik yukleme bilgisi." }, { status: 400 });
     }
+    
+    // Cast to File since we validated it
+    const uploadFile = file as File;
 
-    const data = await storeUploadedFile(bucket, filePath, file);
+    console.log("[v0] POST /api/files - calling storeUploadedFile");
+    const data = await storeUploadedFile(bucket, filePath, uploadFile);
+    console.log("[v0] POST /api/files - success:", data);
     return NextResponse.json({ data });
   } catch (error) {
+    console.error("[v0] POST /api/files - error:", error);
     const message = error instanceof Error ? error.message : "Dosya yuklenemedi.";
     return NextResponse.json({ error: message }, { status: 500 });
   }
